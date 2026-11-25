@@ -30,7 +30,7 @@ The ARC Hub for ICT is co-funded by the Government of Ireland and the European U
 ## Project directory
 
 <!-- projects:start -->
-**All 63 projects**, alphabetically. Each link opens its full profile on [our website](https://ict.archub.ie/arc-hub-for-ict-projects/).
+**All 64 projects**, alphabetically. Each link opens its full profile on [our website](https://ict.archub.ie/arc-hub-for-ict-projects/).
 
 - **[6GOrch](https://ict.archub.ie/projects/6gorch/)** — Optimises how 6G networks allocate computing resources at the edge, so demanding services like autonomous vehicles run reliably on constrained hardware.
 - **[ACROSS](https://ict.archub.ie/projects/ai-agents-for-localisation-operations/)** — A multi-agent AI platform that applies each company’s own terminology and style rules to machine translation, cutting costly human post-editing.
@@ -39,7 +39,7 @@ The ARC Hub for ICT is co-funded by the Government of Ireland and the European U
 - **[AI-Go](https://ict.archub.ie/projects/ai-go/)** — A governance platform that maps every AI model a company runs, tracks performance and cost, and recommends where models can be consolidated.
 - **[AI-Sprayer](https://ict.archub.ie/projects/ai-sprayer/)** — A chemical-free precision weeding, fertigation and irrigation platform for organic farms, using computer vision to target hot water at individual weeds.
 - **[AIRIS](https://ict.archub.ie/projects/airis/)** — A RegTech platform for reporting serious AI incidents under Article 73 of the EU AI Act, connecting enterprise compliance systems directly to regulators.
-- **[Alert](https://ict.archub.ie/projects/alert/)** — Machine learning that automatically fixes lint errors in chip-design code, aiming to cut lint-closure time by 80% for semiconductor design teams.
+- **[ALERT](https://ict.archub.ie/projects/alert/)** — Machine learning that automatically fixes lint errors in chip-design code, aiming to cut lint-closure time by 80% for semiconductor design teams.
 - **[AutoTwin-TSN](https://ict.archub.ie/projects/autotwin-tsn/)** — An AI-assisted digital twin that automates the design, configuration and validation of converged 5G and Time-Sensitive Networking for industrial automation.
 - **[BIO-SMART](https://ict.archub.ie/projects/bio-smart/)** — An explainable AI platform that speeds up the design of sustainable biopolymer coatings for food packaging and healthcare, reducing lab work and food waste.
 - **[Cardiac Rehab](https://ict.archub.ie/projects/cardiac-rehab/)** — A remote cardiac rehabilitation platform combining wearables and validated exercise protocols, reaching patients unlikely to attend centre-based programmes.
@@ -47,7 +47,7 @@ The ARC Hub for ICT is co-funded by the Government of Ireland and the European U
 - **[Climate Parametric Risk Solution (CPRS)](https://ict.archub.ie/projects/climate-parametric-risk-solution-cprs/)** — Parametric climate risk products for agriculture and renewable energy, helping farmers, lenders and operators manage weather-driven revenue volatility.
 - **[Co-Decide](https://ict.archub.ie/projects/co-decide/)** — An AI-enabled platform that prepares people with serious illness for shared decision-making, turning advance care planning from paperwork into conversation.
 - **[ColdChain](https://ict.archub.ie/projects/coldchain/)** — A low-cost, disposable RFID tag that signals remotely if frozen goods rise above zero, enabling continuous cold-chain monitoring across the supply chain.
-- **[Data Built](https://ict.archub.ie/projects/data-built/)** — Construction remains one of the least digitised industries globally, with fragmented, inconsistent and multilingual data creating significant barriers to efficiency, benchmarking and sustainability reporting.
+- **[Data Built](https://ict.archub.ie/projects/data-built/)** — DataBuilt is an innovative, two-stage AI platform that automatically classifies multilingual construction descriptions into standardised categories and matches materials with carbon databases.
 - **[Dustec](https://ict.archub.ie/projects/dust-monitoring-solution-for-the-construction-sector/)** — An accurate, low-cost dust monitoring system built for small construction firms, making occupational exposure compliance affordable on site.
 - **[EAComm](https://ict.archub.ie/projects/eacomm/)** — High-bandwidth optical neuromorphic AI chips that cut the electricity and water data centres consume to run rapidly growing AI workloads.
 - **[EleVate](https://ict.archub.ie/projects/elevate/)** — An EV fleet battery platform using real-time vehicle data and AI to extend battery life, cut maintenance costs and improve fleet reliability.
@@ -90,6 +90,7 @@ The ARC Hub for ICT is co-funded by the Government of Ireland and the European U
 - **[Sign2me](https://ict.archub.ie/projects/sign2me/)** — A mobile app that interprets sign language into English in real time, adapting to the signer’s fluency and dialect across everyday interactions.
 - **[SoccerIQ](https://ict.archub.ie/projects/soccer-iq/)** — Connects GPS and accelerometer data with tactical video analysis, automating insight that until now required labour-intensive manual coding.
 - **[TEMPEST](https://ict.archub.ie/projects/tempest/)** — Protects UAV communications from jamming by fusing spectrum measurements, RF fingerprinting and terrain data to reroute flights in real time.
+- **[The SBRS Platform](https://ict.archub.ie/projects/the-sbrs-platform/)** — The Spatial Breast Risk Score (SBRS) is an innovative AI-powered platform designed to transform how the risk of breast cancer recurrence is assessed following surgery.
 - **[TrueFrame](https://ict.archub.ie/projects/trueframe/)** — Predicts optimal AV1 encoder settings in a single pass, removing the repeated trial encodes that drive up cloud costs and energy use.
 - **[VISION3D](https://ict.archub.ie/projects/vision3d/)** — Uses holographic volumetric 3D printing to produce next-generation intraocular lenses, improving visual quality after cataract surgery.
 - **[VitalSignRadar](https://ict.archub.ie/projects/vitalsignradar/)** — Millimetre-wave radar that monitors breathing and micro-movements through clothing and barriers, with no wearable or physical contact required.
