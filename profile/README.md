@@ -79,7 +79,7 @@ The ARC Hub for ICT is co-funded by the Government of Ireland and the European U
 - **[PromptMe](https://ict.archub.ie/projects/promptme/)** — A copilot for product definition, helping product managers turn scattered, ambiguous inputs into clear, consistent requirements before development starts.
 - **[ProstheticAI](https://ict.archub.ie/projects/prostheticai/)** — An AI platform recommending personalised prosthesis configurations from patient data, improving socket fit, comfort and rehabilitation outcomes.
 - **[Proxnote](https://ict.archub.ie/projects/proxnote/)** — Verifies authentic student authorship by capturing the writing process itself, rather than analysing finished text for AI-generated content.
-- **[Pyrovista](https://ict.archub.ie/projects/pryovista/)** — Processes the 60 million-plus thermal data points a metal 3D print generates, predicting density and hardness without costly ex-situ testing.
+- **[Pyrovista](https://ict.archub.ie/projects/pyrovista/)** — Processes the 60 million-plus thermal data points a metal 3D print generates, predicting density and hardness without costly ex-situ testing.
 - **[Pyrus\+\+](https://ict.archub.ie/projects/pyrus/)** — A no-code platform for building AI, machine learning and analytics pipelines by drag-and-drop, from school classrooms to research teams.
 - **[RanControl](https://ict.archub.ie/projects/rancontrol/)** — Reinforcement learning xApps that let Open RAN networks adapt to new tasks without forgetting previous ones, supporting diverse 5G service demands.
 - **[ReFocus](https://ict.archub.ie/projects/refocus/)** — The first hearing device to improve speech comprehension by shifting where sound appears to come from, developed for autistic listeners in noisy settings.
